@@ -1,0 +1,59 @@
+    1  install bzip
+    2  sudo apt install bzip
+    3  sudo apt update
+    4  sudo apt upgrade
+    5  sudo apt install bzip
+    6  sudo apt install bzip2
+    7  cat $HOME/.ssh/*.pub
+    8  sudo reboot
+    9  cd repogit/
+   10  ls
+   11  cd TP_AySO/
+   12  grep"model name"/proc/cpuinfo | head -n1 >> datos_usuarios.txt
+   13  grep "model name"/proc/cpuinfo | head -n1 >> datos_usuarios.txt
+   14  grep "model name" /proc/cpuinfo | head -n1 >> datos_usuarios.txt
+   15  git add .
+   16  git status
+   17  git commit -m "feat: Añadiendo información de CPU"
+   18  git status
+   19  git push
+   20  ls
+   21  rm datos_usuarios.txt 
+   22  grep "model name" /proc/cpuinfo | head -n1 >> datos_usuario.txt
+   23  git add .
+   24  git status
+   25  git commit -m "feat: Añadiendo información de CPU"
+   26  git push
+   27  cat <<EOF >> README.md
+   28  Alumno: Martin Urriche
+   29  División: 315
+   30  Turno: Noche
+   31  EOF
+   32  git add README.md datos_usuario.txt 
+   33  git commit -m "ADD: Añadiendo Readme y datos de usuario"
+   34  git status
+   35  git push
+   36  history -a
+   37  sudo apt install lvm2
+   38  lsblk
+   39  fdisk /dev/sdb
+   40  sudo fdisk /dev/sdb
+   41  sudo fdisk /dev/sdc
+   42  sudo fdisk /dev/sdd
+   43  lsblk
+   44  sudo pvcreate /dev/sdb1 /dev/sdc1 /dev/sdd1
+   45  sudo vgcreate datos /dev/sdb1 /dev/sdc1 /dev/sdd1
+   46  sudo create lvcreate -L 1G -n www datos
+   47  sudo lvcreate -L 1G -n www datos
+   48  sudo lvcreate -L 4G -n salvas datos
+   49  sudo mkfs.ext4 /dev/datos/www
+   50  sudo mkfs.ext4 /dev/datos/salvas
+   51  sudo mkdir /mnt/WWW
+   52  sudo mount /dev/datos/www  /mnt/WWW
+   53  sudo vgdisplay datos
+   54  sudo lvextend -L +1G /dev/datos/www
+   55  sudo lvreduce -L -1G /dev/datos/salvas
+   56  sudo lvreduce -L -1G --resizefs /dev/datos/salvas
+   57  sudo lvextend -L +1G /dev/datos/www
+   58  history
+   59  history > history.txt
